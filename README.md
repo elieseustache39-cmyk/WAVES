@@ -1,0 +1,2 @@
+# WAVES
+VECTORSCOPE · LUFS · PEAK DBFS SUB→AIR by Boyfriend*
